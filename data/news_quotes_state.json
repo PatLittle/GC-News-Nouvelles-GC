@@ -4850,6 +4850,17 @@
     "updated_at": "2026-05-12T14:41:03.283313+00:00",
     "version": 6
   },
+  "083d5446d16be86cbfc5461f4376ed5c|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
+    "PUBDATE": "2026-11-14 10:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
+    "hash": "083d5446d16be86cbfc5461f4376ed5c",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-07T05:50:01.394527+00:00",
+    "version": 6
+  },
   "083dbf59c56895606d69dedce73a5f78|2024-11-24 14:53:53|https://www.canada.ca/en/environment-climate-change/news/2024/11/as-cop29-wraps-up-canada-reaffirms-its-commitment-to-global-climate-action-and-remains-determined-to-keep-15-c-alive.html|https://www.canada.ca/fr/environnement-changement-climatique/nouvelles/2024/11/alors-que-la-cop29-se-termine-le-canada-reitere-son-engagement-envers-laction-climatique-mondiale-et-demeure-determine-a-garder-vivant-lobjectif-de.html": {
     "PUBDATE": "2024-11-24 14:53:53",
     "TITLE_URL_EN": "https://www.canada.ca/en/environment-climate-change/news/2024/11/as-cop29-wraps-up-canada-reaffirms-its-commitment-to-global-climate-action-and-remains-determined-to-keep-15-c-alive.html",
@@ -61379,17 +61390,6 @@
     "updated_at": "2026-05-12T14:44:14.900870+00:00",
     "version": 6
   },
-  "60d66525153df88f619bd932e3884864|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
-    "PUBDATE": "2026-11-14 10:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
-    "hash": "60d66525153df88f619bd932e3884864",
-    "image_count": 0,
-    "quote_count": 2,
-    "status": "ok",
-    "updated_at": "2026-12-05T05:44:03.462017+00:00",
-    "version": 6
-  },
   "60daa8ed0b7204aff386297a96d301ff|2026-11-10 09:00:55|https://www.canada.ca/en/global-affairs/news/2026/11/backgrounder-project-announcements-made-by-secretary-of-state-sarai-during-visit-to-zambia.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/11/document-dinformation--annonces-de-projets-faites-par-le-secretaire-detat-sarai-lors-de-sa-visite-en-zambie.html": {
     "PUBDATE": "2026-11-10 09:00:55",
     "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/11/backgrounder-project-announcements-made-by-secretary-of-state-sarai-during-visit-to-zambia.html",
@@ -76183,6 +76183,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:13:37.940510+00:00",
+    "version": 6
+  },
+  "796e68b99957c34207f3b3b6f126514c|2026-12-06 09:16:20|https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-strengthens-canada-india-economic-ties-during-visit-to-mumbai-and-new-delhi.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/le-ministre-sidhu-renforce-les-liens-economiques-entre-le-canada-et-linde-lors-de-sa-visite-a-mumbai-et-a-new-delhi.html": {
+    "PUBDATE": "2026-12-06 09:16:20",
+    "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-strengthens-canada-india-economic-ties-during-visit-to-mumbai-and-new-delhi.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/le-ministre-sidhu-renforce-les-liens-economiques-entre-le-canada-et-linde-lors-de-sa-visite-a-mumbai-et-a-new-delhi.html",
+    "hash": "796e68b99957c34207f3b3b6f126514c",
+    "image_count": 0,
+    "quote_count": 1,
+    "status": "ok",
+    "updated_at": "2026-12-07T05:50:01.291933+00:00",
     "version": 6
   },
   "796fbe29afcf3c7bfc5b062fe837e04f|2026-08-28 10:19:06|https://www.canada.ca/en/national-film-board/news/2026/08/new-national-film-board-of-canada-collection-launches-on-crave-expanding-access-to-acclaimed-canadian-stories-starting-august-1-subscribers-can-enj.html|https://www.canada.ca/fr/office-national-film/nouvelles/2026/08/crave-facilite-lacces-a-certains-grands-recits-du-pays-en-diffusant-de-nouveaux-titres-de-la-collection-de-loffice-national-du-film-du-canada-depui.html": {
@@ -95820,6 +95831,17 @@
     "updated_at": "2026-05-12T14:09:04.745390+00:00",
     "version": 6
   },
+  "98bce67346e57019969fcad439e1f4b3|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
+    "PUBDATE": "2026-11-14 10:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
+    "hash": "98bce67346e57019969fcad439e1f4b3",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-07T05:50:00.493872+00:00",
+    "version": 6
+  },
   "98cb9dcade5dc15ac12179a411f5b8b7|2026-04-29 22:34:48|https://www.canada.ca/en/department-finance/news/2026/04/canada-welcomes-progress-towards-the-establishment-of-the-defence-security-and-resilience-bank-and-hosting-its-headquarters.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2026/04/le-canada-se-rejouit-des-progres-realises-vers-letablissement-de-la-banque-de-la-defense-de-la-securite-et-de-la-resilience.html": {
     "PUBDATE": "2026-04-29 22:34:48",
     "TITLE_URL_EN": "https://www.canada.ca/en/department-finance/news/2026/04/canada-welcomes-progress-towards-the-establishment-of-the-defence-security-and-resilience-bank-and-hosting-its-headquarters.html",
@@ -98053,6 +98075,17 @@
     "updated_at": "2026-05-12T15:02:58.745548+00:00",
     "version": 6
   },
+  "9be49743696039eee573f7e5b0f57ccb|2026-12-06 09:05:09|https://www.canada.ca/en/women-gender-equality/news/2026/12/statement-by-minister-rechie-valdez-on-the-national-day-of-remembrance-and-action-on-violence-against-women.html|https://www.canada.ca/fr/femmes-egalite-genres/nouvelles/2026/12/declaration-de-la-ministre-rechie-valdez-a-loccasion-de-la-journee-nationale-de-commemoration-et-daction-contre-la-violence-faite-aux-femmes.html": {
+    "PUBDATE": "2026-12-06 09:05:09",
+    "TITLE_URL_EN": "https://www.canada.ca/en/women-gender-equality/news/2026/12/statement-by-minister-rechie-valdez-on-the-national-day-of-remembrance-and-action-on-violence-against-women.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/femmes-egalite-genres/nouvelles/2026/12/declaration-de-la-ministre-rechie-valdez-a-loccasion-de-la-journee-nationale-de-commemoration-et-daction-contre-la-violence-faite-aux-femmes.html",
+    "hash": "9be49743696039eee573f7e5b0f57ccb",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-07T05:50:00.307831+00:00",
+    "version": 6
+  },
   "9bec4972fec914a4d855069aa902a9e0|2026-09-14 09:00:00|https://www.canada.ca/en/revenue-agency/news/2026/09/greater-tax-certainty-for-major-investments-in-canada.html|https://www.canada.ca/fr/agence-revenu/nouvelles/2026/09/une-plus-grande-certitude-fiscale-pour-les-investissements-majeurs-au-canada.html": {
     "PUBDATE": "2026-09-14 09:00:00",
     "TITLE_URL_EN": "https://www.canada.ca/en/revenue-agency/news/2026/09/greater-tax-certainty-for-major-investments-in-canada.html",
@@ -98359,17 +98392,6 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:38:23.007783+00:00",
-    "version": 6
-  },
-  "9c5a4fb04e690a19a164d1c3ae78bca9|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
-    "PUBDATE": "2026-11-14 10:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
-    "hash": "9c5a4fb04e690a19a164d1c3ae78bca9",
-    "image_count": 0,
-    "quote_count": 2,
-    "status": "ok",
-    "updated_at": "2026-12-05T05:44:04.343539+00:00",
     "version": 6
   },
   "9c5aa90be63a82d89fa378a302b5b865|2026-11-14 12:51:00|https://www.canada.ca/en/agriculture-agri-food/news/2026/11/minister-macdonald-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/11/le-ministre-macdonald-presente-les-investissements-du-gouvernement-du-canada-dans-le-budget-de-2026--maitres-chez-nous.html": {
@@ -126398,6 +126420,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-16T02:31:58.832529+00:00",
+    "version": 6
+  },
+  "c9a05075307d066ca02b89a671afd724|2026-12-06 10:00:00|https://www.canada.ca/en/canadian-heritage/news/2026/12/government-of-canada-supports-cooperative-radio-restigouche-in-its-efforts-to-promote-the-french-language.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-cooperative-radio-restigouche-dans-ses-efforts-de-promotion-du-francais.html": {
+    "PUBDATE": "2026-12-06 10:00:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/12/government-of-canada-supports-cooperative-radio-restigouche-in-its-efforts-to-promote-the-french-language.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-cooperative-radio-restigouche-dans-ses-efforts-de-promotion-du-francais.html",
+    "hash": "c9a05075307d066ca02b89a671afd724",
+    "image_count": 0,
+    "quote_count": 5,
+    "status": "ok",
+    "updated_at": "2026-12-07T05:50:00.308000+00:00",
     "version": 6
   },
   "c9ad2db905c3bb313bf4ea1a9438f921|2026-10-27 09:59:52|https://www.canada.ca/en/employment-social-development/news/2026/10/backgrounder-canada-summer-jobs-2027.html|https://www.canada.ca/fr/emploi-developpement-social/nouvelles/2026/10/document-dinformation-emplois-dete-canada-2027.html": {
@@ -155792,6 +155825,17 @@
     "updated_at": "2026-11-25T06:38:45.745744+00:00",
     "version": 6
   },
+  "f95789626166c908fc15a7ecab515a95|2026-12-06 12:00:00|https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-member-of-parliament-michael-ma-announces-15-million-to-help-badminton-canada-host-the-2027-bwf-world-champion.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/batir-un-canada-fort-grace-au-sport--le-depute-michael-ma-annonce-un-appui-de-15-million-de-dollars-pour-aider-badminton-canada-a-accueillir-les-ch.html": {
+    "PUBDATE": "2026-12-06 12:00:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-member-of-parliament-michael-ma-announces-15-million-to-help-badminton-canada-host-the-2027-bwf-world-champion.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/batir-un-canada-fort-grace-au-sport--le-depute-michael-ma-annonce-un-appui-de-15-million-de-dollars-pour-aider-badminton-canada-a-accueillir-les-ch.html",
+    "hash": "f95789626166c908fc15a7ecab515a95",
+    "image_count": 0,
+    "quote_count": 3,
+    "status": "ok",
+    "updated_at": "2026-12-07T05:50:01.292101+00:00",
+    "version": 6
+  },
   "f9590c8202c05b5d0540530b7efd4066|2026-02-16 16:50:30|https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-meets-with-italys-deputy-prime-minister-and-minister-of-foreign-affairs.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/02/la-ministre-anand-rencontre-le-vice-premier-ministre-et-ministre-des-affaires-etrangeres-de-litalie.html": {
     "PUBDATE": "2026-02-16 16:50:30",
     "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-meets-with-italys-deputy-prime-minister-and-minister-of-foreign-affairs.html",
@@ -156318,6 +156362,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-07-03T02:28:51.040564+00:00",
+    "version": 6
+  },
+  "fa17dc5a5c217ebc79d0b1033db9ba7e|2026-12-06 10:15:00|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-essential-wastewater-infrastructure-to-support-more-housing-in-bois-joli.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/le-canada-et-nouveau-brunswick-investissent-dans-des-infrastructures-deaux-usees-pour-soutenir-la-construction-dun-plus-grand-nombre-de-logements-d.html": {
+    "PUBDATE": "2026-12-06 10:15:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-and-new-brunswick-invest-in-essential-wastewater-infrastructure-to-support-more-housing-in-bois-joli.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/le-canada-et-nouveau-brunswick-investissent-dans-des-infrastructures-deaux-usees-pour-soutenir-la-construction-dun-plus-grand-nombre-de-logements-d.html",
+    "hash": "fa17dc5a5c217ebc79d0b1033db9ba7e",
+    "image_count": 0,
+    "quote_count": 3,
+    "status": "ok",
+    "updated_at": "2026-12-07T05:50:01.394701+00:00",
     "version": 6
   },
   "fa19666b3df24f6c9ea340e5d18d4f0b|2024-07-18 11:30:11|https://www.canada.ca/en/department-national-defence/news/2024/07/general-jennie-carignan-assumes-command-as-chief-of-the-defence-staff.html|https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2024/07/la-generale-jennie-carignan-prend-le-commandement-a-titre-de-chef-detatmajor-de-la-defense.html": {
