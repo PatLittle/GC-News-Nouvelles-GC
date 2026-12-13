@@ -4916,17 +4916,6 @@
     "updated_at": "2026-05-12T14:41:03.283313+00:00",
     "version": 6
   },
-  "083d5446d16be86cbfc5461f4376ed5c|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
-    "PUBDATE": "2026-11-14 10:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
-    "hash": "083d5446d16be86cbfc5461f4376ed5c",
-    "image_count": 0,
-    "quote_count": 2,
-    "status": "ok",
-    "updated_at": "2026-12-10T12:37:41.585019+00:00",
-    "version": 6
-  },
   "083dbf59c56895606d69dedce73a5f78|2024-11-24 14:53:53|https://www.canada.ca/en/environment-climate-change/news/2024/11/as-cop29-wraps-up-canada-reaffirms-its-commitment-to-global-climate-action-and-remains-determined-to-keep-15-c-alive.html|https://www.canada.ca/fr/environnement-changement-climatique/nouvelles/2024/11/alors-que-la-cop29-se-termine-le-canada-reitere-son-engagement-envers-laction-climatique-mondiale-et-demeure-determine-a-garder-vivant-lobjectif-de.html": {
     "PUBDATE": "2024-11-24 14:53:53",
     "TITLE_URL_EN": "https://www.canada.ca/en/environment-climate-change/news/2024/11/as-cop29-wraps-up-canada-reaffirms-its-commitment-to-global-climate-action-and-remains-determined-to-keep-15-c-alive.html",
@@ -61874,6 +61863,17 @@
     "updated_at": "2026-05-12T14:44:14.900870+00:00",
     "version": 6
   },
+  "60d66525153df88f619bd932e3884864|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
+    "PUBDATE": "2026-11-14 10:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
+    "hash": "60d66525153df88f619bd932e3884864",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:19:00.954235+00:00",
+    "version": 6
+  },
   "60daa8ed0b7204aff386297a96d301ff|2026-11-10 09:00:55|https://www.canada.ca/en/global-affairs/news/2026/11/backgrounder-project-announcements-made-by-secretary-of-state-sarai-during-visit-to-zambia.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/11/document-dinformation--annonces-de-projets-faites-par-le-secretaire-detat-sarai-lors-de-sa-visite-en-zambie.html": {
     "PUBDATE": "2026-11-10 09:00:55",
     "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/11/backgrounder-project-announcements-made-by-secretary-of-state-sarai-during-visit-to-zambia.html",
@@ -62169,17 +62169,6 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T15:09:56.838296+00:00",
-    "version": 6
-  },
-  "615f869c815956da51e2b887f7a35379|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
-    "PUBDATE": "2026-12-04 15:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
-    "hash": "615f869c815956da51e2b887f7a35379",
-    "image_count": 1,
-    "quote_count": 4,
-    "status": "ok",
-    "updated_at": "2026-12-10T12:37:44.463829+00:00",
     "version": 6
   },
   "6166b83051f7a905efefc2037fbd66ac|2024-12-13 09:10:00|https://www.canada.ca/en/canadian-heritage/news/2024/12/statement-by-minister-khera-on-the-the-birthday-of-his-highness-prince-karim-aga-khan-iv.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2024/12/declaration-de-la-ministre-khera-a-loccasion-de-lanniversaire-de-son-altesse-le-prince-karim-aga-khan-iv.html": {
@@ -84039,6 +84028,17 @@
     "updated_at": "2026-05-12T14:47:55.423370+00:00",
     "version": 6
   },
+  "851d9068f182800d0b81415602c73bb7|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
+    "PUBDATE": "2026-12-04 15:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
+    "hash": "851d9068f182800d0b81415602c73bb7",
+    "image_count": 1,
+    "quote_count": 4,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:19:04.797000+00:00",
+    "version": 6
+  },
   "8524ec3813709a562d09f2e219f663a8|2026-02-26 14:14:31|https://www.canada.ca/en/department-national-defence/news/2026/02/department-of-national-defence-to-accept-naval-large-tug-canso.html|https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/02/le-ministere-de-la-defense-nationale-accepte-la-livraison-du-gros-remorqueur-naval-canso.html": {
     "PUBDATE": "2026-02-26 14:14:31",
     "TITLE_URL_EN": "https://www.canada.ca/en/department-national-defence/news/2026/02/department-of-national-defence-to-accept-naval-large-tug-canso.html",
@@ -90782,6 +90782,17 @@
     "updated_at": "2026-11-11T04:16:16.673081+00:00",
     "version": 6
   },
+  "8fc4bc319bf3abfb06f53e7e584595b6|2026-12-12 20:12:57|https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-meets-with-indias-minister-of-external-affairs.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/la-ministre-anand-rencontre-le-ministre-indien-des-affaires-etrangeres.html": {
+    "PUBDATE": "2026-12-12 20:12:57",
+    "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-meets-with-indias-minister-of-external-affairs.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/la-ministre-anand-rencontre-le-ministre-indien-des-affaires-etrangeres.html",
+    "hash": "8fc4bc319bf3abfb06f53e7e584595b6",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:18:58.743748+00:00",
+    "version": 6
+  },
   "8fca97f50e13b901524a5640806a882c|2026-10-19 20:11:39|https://www.canada.ca/en/global-affairs/news/2026/10/canada-dominican-republic-joint-statement.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/10/declaration-commune-canada-republique-dominicaine.html": {
     "PUBDATE": "2026-10-19 20:11:39",
     "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/10/canada-dominican-republic-joint-statement.html",
@@ -96546,17 +96557,6 @@
     "updated_at": "2026-05-12T14:09:04.745390+00:00",
     "version": 6
   },
-  "98bce67346e57019969fcad439e1f4b3|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
-    "PUBDATE": "2026-11-14 10:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
-    "hash": "98bce67346e57019969fcad439e1f4b3",
-    "image_count": 0,
-    "quote_count": 2,
-    "status": "ok",
-    "updated_at": "2026-12-10T12:37:41.587174+00:00",
-    "version": 6
-  },
   "98cb9dcade5dc15ac12179a411f5b8b7|2026-04-29 22:34:48|https://www.canada.ca/en/department-finance/news/2026/04/canada-welcomes-progress-towards-the-establishment-of-the-defence-security-and-resilience-bank-and-hosting-its-headquarters.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2026/04/le-canada-se-rejouit-des-progres-realises-vers-letablissement-de-la-banque-de-la-defense-de-la-securite-et-de-la-resilience.html": {
     "PUBDATE": "2026-04-29 22:34:48",
     "TITLE_URL_EN": "https://www.canada.ca/en/department-finance/news/2026/04/canada-welcomes-progress-towards-the-establishment-of-the-defence-security-and-resilience-bank-and-hosting-its-headquarters.html",
@@ -99164,6 +99164,17 @@
     "updated_at": "2026-05-12T14:38:23.007783+00:00",
     "version": 6
   },
+  "9c5a4fb04e690a19a164d1c3ae78bca9|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
+    "PUBDATE": "2026-11-14 10:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
+    "hash": "9c5a4fb04e690a19a164d1c3ae78bca9",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:19:00.949915+00:00",
+    "version": 6
+  },
   "9c5aa90be63a82d89fa378a302b5b865|2026-11-14 12:51:00|https://www.canada.ca/en/agriculture-agri-food/news/2026/11/minister-macdonald-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/11/le-ministre-macdonald-presente-les-investissements-du-gouvernement-du-canada-dans-le-budget-de-2026--maitres-chez-nous.html": {
     "PUBDATE": "2026-11-14 12:51:00",
     "TITLE_URL_EN": "https://www.canada.ca/en/agriculture-agri-food/news/2026/11/minister-macdonald-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
@@ -101494,6 +101505,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:15:31.706032+00:00",
+    "version": 6
+  },
+  "9f878a9abd3f2ae98c2f0e98abfcc008|2026-12-12 13:00:00|https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-government-of-canada-strengthens-support-for-national-multisport-service-organizations.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/batir-un-canada-fort-grace-au-sport--le-gouvernement-du-canada-accroit-son-appui-aux-organismes-nationaux-de-services-multisports.html": {
+    "PUBDATE": "2026-12-12 13:00:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/12/building-canada-strong-through-sport-government-of-canada-strengthens-support-for-national-multisport-service-organizations.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/batir-un-canada-fort-grace-au-sport--le-gouvernement-du-canada-accroit-son-appui-aux-organismes-nationaux-de-services-multisports.html",
+    "hash": "9f878a9abd3f2ae98c2f0e98abfcc008",
+    "image_count": 0,
+    "quote_count": 4,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:19:02.688391+00:00",
     "version": 6
   },
   "9f889785dd70f00ec8154ae238f0ce3a|2024-07-29 10:26:36|https://www.canada.ca/en/environment-climate-change/news/2024/07/the-government-of-canada-to-announce-an-investment-to-protect-the-waters-of-lake-winnipeg.html|https://www.canada.ca/fr/environnement-changement-climatique/nouvelles/2024/07/le-gouvernement-du-canada-annoncera-un-investissement-dans-le-cadre-du-programme-du-bassin-du-lac-winnipeg.html": {
@@ -110151,6 +110173,17 @@
     "quote_count": 1,
     "status": "ok",
     "updated_at": "2026-05-12T14:57:11.569531+00:00",
+    "version": 6
+  },
+  "ae3c30c4dc21c0be7557c1a6131918d0|2026-12-12 22:28:31|https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/le-ministre-sidhu-rencontre-le-ministre-indien-du-commerce-et-de-lindustrie-et-accueille-favorablement-la-conclusion-des-negociations-sur-un-accord.html": {
+    "PUBDATE": "2026-12-12 22:28:31",
+    "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-meets-with-indias-minister-of-commerce-and-industry-and-welcomes-conclusion-of-negotiations-on-canada-india-comprehensive-economic-p.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/le-ministre-sidhu-rencontre-le-ministre-indien-du-commerce-et-de-lindustrie-et-accueille-favorablement-la-conclusion-des-negociations-sur-un-accord.html",
+    "hash": "ae3c30c4dc21c0be7557c1a6131918d0",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:19:02.738426+00:00",
     "version": 6
   },
   "ae3d9d3f375eb2eebb02ddb8a87fe236|2024-06-07 15:00:00|https://www.canada.ca/en/office-infrastructure/news/2024/05/samuel-de-champlain-bridge-special-illumination-for-national-day-against-gun-violence.html|https://www.canada.ca/fr/bureau-infrastructure/nouvelles/2024/05/pont-samuel-de-champlain--illumination-speciale-pour-la-journee-nationale-contre-la-violence-liee-aux-armes-a-feu.html": {
@@ -126807,6 +126840,17 @@
     "updated_at": "2026-05-12T14:39:34.407680+00:00",
     "version": 6
   },
+  "c8ab81db246fb6d79bab4a277eca65fc|2026-12-12 13:00:00|https://www.canada.ca/en/canadian-heritage/news/2026/12/backgrounder-building-canada-strong-through-sport-government-of-canada-strengthens-support-for-national-multisport-organizations.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/document-dinformation--batir-un-canada-fort-grace-au-sport--le-gouvernement-du-canada-accroit-son-appui-aux-organismes-nationaux-de-services-multis.html": {
+    "PUBDATE": "2026-12-12 13:00:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/12/backgrounder-building-canada-strong-through-sport-government-of-canada-strengthens-support-for-national-multisport-organizations.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/12/document-dinformation--batir-un-canada-fort-grace-au-sport--le-gouvernement-du-canada-accroit-son-appui-aux-organismes-nationaux-de-services-multis.html",
+    "hash": "c8ab81db246fb6d79bab4a277eca65fc",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:19:00.758226+00:00",
+    "version": 6
+  },
   "c8acc5a81272ff82a34fc07d60f49c19|2026-02-06 10:20:00|https://www.canada.ca/en/canadian-heritage/news/2026/02/secretary-of-state-van-koeverden-cheers-on-team-canada-as-milano-cortina-2026-olympic-winter-games-begin.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/02/le-secretaire-detat-van-koeverden-encourage-equipe-canada-a-louverture-des-jeux-olympiques-dhiver-de-milano-cortina-2026.html": {
     "PUBDATE": "2026-02-06 10:20:00",
     "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/02/secretary-of-state-van-koeverden-cheers-on-team-canada-as-milano-cortina-2026-olympic-winter-games-begin.html",
@@ -133075,17 +133119,6 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:21:56.206648+00:00",
-    "version": 6
-  },
-  "d20ca2f4685dab34f103a29c7739207c|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
-    "PUBDATE": "2026-12-04 15:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
-    "hash": "d20ca2f4685dab34f103a29c7739207c",
-    "image_count": 0,
-    "quote_count": 0,
-    "status": "ok",
-    "updated_at": "2026-12-10T12:37:41.313817+00:00",
     "version": 6
   },
   "d20e77afdbad04840e83c5e9b32e8226|2025-02-19 14:34:57|https://www.canada.ca/en/public-safety-canada/news/2025/02/government-of-canada-invests-up-to-48-million-to-raise-awareness-about-laws-designed-to-keep-canadians-safe-from-firearms-violence.html|https://www.canada.ca/fr/securite-publique-canada/nouvelles/2025/02/le-gouvernement-du-canada-investit-jusqua-48-millions-de-dollars-pour-sensibiliser-les-canadiens-aux-lois-concues-pour-les-proteger-contre-la-viole.html": {
@@ -142612,6 +142645,17 @@
     "quote_count": 3,
     "status": "ok",
     "updated_at": "2026-08-25T00:58:35.637227+00:00",
+    "version": 6
+  },
+  "e1815228e191be79e34a8a7e249d3d11|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
+    "PUBDATE": "2026-12-04 15:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
+    "hash": "e1815228e191be79e34a8a7e249d3d11",
+    "image_count": 1,
+    "quote_count": 4,
+    "status": "ok",
+    "updated_at": "2026-12-13T11:19:04.852538+00:00",
     "version": 6
   },
   "e18608488a2ff5a64453394bd61075cf|2026-11-20 10:46:47|https://www.canada.ca/en/employment-social-development/news/2026/11/statement-by-the-secretary-of-state-for-children-and-youth-on-national-child-day-2026.html|https://www.canada.ca/fr/emploi-developpement-social/nouvelles/2026/11/declaration-de-la-secretaire-detat-a-lenfance-et-a-la-jeunesse-a-loccasion-de-la-journee-nationale-de-lenfantde-2026.html": {
