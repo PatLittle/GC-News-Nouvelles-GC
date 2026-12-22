@@ -5048,6 +5048,17 @@
     "updated_at": "2026-05-12T14:41:03.283313+00:00",
     "version": 6
   },
+  "083d5446d16be86cbfc5461f4376ed5c|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
+    "PUBDATE": "2026-11-14 10:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
+    "hash": "083d5446d16be86cbfc5461f4376ed5c",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:24.422488+00:00",
+    "version": 6
+  },
   "083dbf59c56895606d69dedce73a5f78|2024-11-24 14:53:53|https://www.canada.ca/en/environment-climate-change/news/2024/11/as-cop29-wraps-up-canada-reaffirms-its-commitment-to-global-climate-action-and-remains-determined-to-keep-15-c-alive.html|https://www.canada.ca/fr/environnement-changement-climatique/nouvelles/2024/11/alors-que-la-cop29-se-termine-le-canada-reitere-son-engagement-envers-laction-climatique-mondiale-et-demeure-determine-a-garder-vivant-lobjectif-de.html": {
     "PUBDATE": "2024-11-24 14:53:53",
     "TITLE_URL_EN": "https://www.canada.ca/en/environment-climate-change/news/2024/11/as-cop29-wraps-up-canada-reaffirms-its-commitment-to-global-climate-action-and-remains-determined-to-keep-15-c-alive.html",
@@ -13298,6 +13309,17 @@
     "updated_at": "2026-07-08T23:03:18.836657+00:00",
     "version": 6
   },
+  "149ed324b36994c8eb159302ab556bd9|2026-12-21 18:12:11|https://www.canada.ca/en/defence-investment-agency/news/2026/12/ongoing-fleet-modernization-foreign-military-sales.html|https://www.canada.ca/fr/agence-investissement-defense/nouvelles/2026/12/modernisation-continue-de-la-flotte--ventes-de-materiel-militaire-a-letranger.html": {
+    "PUBDATE": "2026-12-21 18:12:11",
+    "TITLE_URL_EN": "https://www.canada.ca/en/defence-investment-agency/news/2026/12/ongoing-fleet-modernization-foreign-military-sales.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/agence-investissement-defense/nouvelles/2026/12/modernisation-continue-de-la-flotte--ventes-de-materiel-militaire-a-letranger.html",
+    "hash": "149ed324b36994c8eb159302ab556bd9",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:37.684645+00:00",
+    "version": 6
+  },
   "14a06850001e4fd2bbea61aa49c4bba0|2025-06-05 15:40:56|https://www.canada.ca/en/food-inspection-agency/news/2025/06/detection-of-dermo-in-oysters-in-newfoundland-and-labrador.html|https://www.canada.ca/fr/agence-inspection-aliments/nouvelles/2025/06/detection-de-la-maladie-dermo-chez-des-huitres-a-terre-neuve-et-labrador.html": {
     "PUBDATE": "2025-06-05 15:40:56",
     "TITLE_URL_EN": "https://www.canada.ca/en/food-inspection-agency/news/2025/06/detection-of-dermo-in-oysters-in-newfoundland-and-labrador.html",
@@ -18930,6 +18952,17 @@
     "updated_at": "2026-05-12T14:39:45.886322+00:00",
     "version": 6
   },
+  "1cfaee97037daf748e840da0e238b3c1|2026-12-16 13:15:28|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-steveston-sanitary-sewer-rehabilitation.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/batir-un-canada-fort-en-investissant-dans-la-remise-en-etat-des-egouts-sanitaires-de-steveston.html": {
+    "PUBDATE": "2026-12-16 13:15:28",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-steveston-sanitary-sewer-rehabilitation.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/batir-un-canada-fort-en-investissant-dans-la-remise-en-etat-des-egouts-sanitaires-de-steveston.html",
+    "hash": "1cfaee97037daf748e840da0e238b3c1",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:23.777828+00:00",
+    "version": 6
+  },
   "1cfb65bc60c029bcb1c02c8831f030b9|2025-02-27 15:00:00|https://www.canada.ca/en/health-canada/news/2025/02/government-of-canada-to-announce-funding-under-the-substance-use-and-addictions-program-in-yellowknife-northwest-territories.html|https://www.canada.ca/fr/sante-canada/nouvelles/2025/02/le-gouvernement-du-canada-annoncera-un-financement-dans-le-cadre-du-programme-sur-lusage-et-les-dependances-aux-substances-a-yellowknife-dans-les-t.html": {
     "PUBDATE": "2025-02-27 15:00:00",
     "TITLE_URL_EN": "https://www.canada.ca/en/health-canada/news/2025/02/government-of-canada-to-announce-funding-under-the-substance-use-and-addictions-program-in-yellowknife-northwest-territories.html",
@@ -21317,6 +21350,17 @@
     "updated_at": "2026-05-12T14:08:03.998003+00:00",
     "version": 6
   },
+  "20b88a974fba76552b56f56b0b3b1d93|2026-12-10 12:00:15|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-halifax.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/annonce-en-matiere-dinfrastructure-a-halifax.html": {
+    "PUBDATE": "2026-12-10 12:00:15",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-halifax.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/annonce-en-matiere-dinfrastructure-a-halifax.html",
+    "hash": "20b88a974fba76552b56f56b0b3b1d93",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:23.624844+00:00",
+    "version": 6
+  },
   "20bce555bac2930fa0cf81ea12d46827|2026-12-17 14:36:01|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-the-township-of-st-clair.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/annonce-en-matiere-dinfrastructure-dans-le-canton-de-st-clair.html": {
     "PUBDATE": "2026-12-17 14:36:01",
     "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-the-township-of-st-clair.html",
@@ -21579,6 +21623,17 @@
     "quote_count": 5,
     "status": "ok",
     "updated_at": "2026-05-12T14:35:08.713780+00:00",
+    "version": 6
+  },
+  "21341d4b673496d983e548506a182b81|2026-12-21 14:12:06|https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html|https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/la-ministre-joly-annonce-la-nomination-dun-nouveau-statisticien-en-chef-du-canada-et-le-renouvellement-de-mandats-au-conseil-consultatif-canadien-d.html": {
+    "PUBDATE": "2026-12-21 14:12:06",
+    "TITLE_URL_EN": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/minister-joly-announces-appointment-of-new-chief-statistician-of-canada-and-reappointments-to-canadian-statistics-advisory-council.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/la-ministre-joly-annonce-la-nomination-dun-nouveau-statisticien-en-chef-du-canada-et-le-renouvellement-de-mandats-au-conseil-consultatif-canadien-d.html",
+    "hash": "21341d4b673496d983e548506a182b81",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:32.215572+00:00",
     "version": 6
   },
   "213e82a2ab9cc39b4526fc6d7409575d|2024-11-01 10:55:29|https://www.canada.ca/en/department-justice/news/2024/10/minister-of-justice-and-attorney-general-of-canada-announces-a-judicial-appointment-to-the-tax-court-of-canada0.html|https://www.canada.ca/fr/ministere-justice/nouvelles/2024/10/le-ministre-de-la-justice-et-procureur-general-du-canada-annonce-une-nomination-a-la-cour-canadienne-de-limpot0.html": {
@@ -30579,17 +30634,6 @@
     "updated_at": "2026-05-12T13:56:44.342230+00:00",
     "version": 6
   },
-  "2eb40d9df6790562e7f2916eb7db39e8|2026-12-16 13:15:28|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-steveston-sanitary-sewer-rehabilitation.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/batir-un-canada-fort-en-investissant-dans-la-remise-en-etat-des-egouts-sanitaires-de-steveston.html": {
-    "PUBDATE": "2026-12-16 13:15:28",
-    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/building-canada-strong-by-investing-in-steveston-sanitary-sewer-rehabilitation.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/batir-un-canada-fort-en-investissant-dans-la-remise-en-etat-des-egouts-sanitaires-de-steveston.html",
-    "hash": "2eb40d9df6790562e7f2916eb7db39e8",
-    "image_count": 0,
-    "quote_count": 2,
-    "status": "ok",
-    "updated_at": "2026-12-18T03:43:14.049651+00:00",
-    "version": 6
-  },
   "2eb8bbfd7f697fbe7533f872dc4906a5|2026-01-12 14:32:00|https://www.canada.ca/en/public-safety-canada/news/2026/01/minister-anandasangaree-and-secretary-of-state-sahota-to-address-the-growing-threat-of-extortion-targeting-individuals-and-businesses.html|https://www.canada.ca/fr/securite-publique-canada/nouvelles/2026/01/le-ministre-anandasangaree-et-la-secretaire-d-etat-sahota-luttent-contre-la-menace-croissante-que-represente-l-extorsion-visant-les-particuliers-et.html": {
     "PUBDATE": "2026-01-12 14:32:00",
     "TITLE_URL_EN": "https://www.canada.ca/en/public-safety-canada/news/2026/01/minister-anandasangaree-and-secretary-of-state-sahota-to-address-the-growing-threat-of-extortion-targeting-individuals-and-businesses.html",
@@ -31952,6 +31996,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T13:34:59.172421+00:00",
+    "version": 6
+  },
+  "30eae24812ba6213511656802f45318e|2026-12-15 14:56:09|https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-government-of-canada-government-of-quebec-and-the-city-of-quebec-celebrate-the-official-opening-of-the-yahndawa-community-living-environment.html|https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/les-gouvernements-du-canada-et-du-quebec-et-la-ville-de-quebec-celebrent-linauguration-du-milieu-de-vie-communautaire-yahndawa.html": {
+    "PUBDATE": "2026-12-15 14:56:09",
+    "TITLE_URL_EN": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-government-of-canada-government-of-quebec-and-the-city-of-quebec-celebrate-the-official-opening-of-the-yahndawa-community-living-environment.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/les-gouvernements-du-canada-et-du-quebec-et-la-ville-de-quebec-celebrent-linauguration-du-milieu-de-vie-communautaire-yahndawa.html",
+    "hash": "30eae24812ba6213511656802f45318e",
+    "image_count": 0,
+    "quote_count": 9,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:23.617571+00:00",
     "version": 6
   },
   "30f0ac1ce70eb387afd4c908fd998ea7|2026-09-11 17:30:33|https://www.canada.ca/en/agriculture-agri-food/news/2026/09/minister-macdonald-concludes-successful-outreach-to-southern-alberta.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/09/le-ministre-macdonald-conclut-une-visite-fructueuse-dans-le-sud-de-lalberta.html": {
@@ -33404,6 +33459,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-09-21T02:56:14.196319+00:00",
+    "version": 6
+  },
+  "333ead66212dc24de6b621a575e3cae8|2026-12-21 14:02:12|https://www.canada.ca/en/environment-climate-change/news/2026/12/carbon-capture-utilization-and-storage-ccus-projects-in-ontario-to-be-eligible-for-investment-tax-credits.html|https://www.canada.ca/fr/environnement-changement-climatique/nouvelles/2026/12/les-projets-de-captage-dutilisation-et-de-stockage-du-carbone-en-ontario-seront-admissibles-a-des-credits-dimpot-a-linvestissement.html": {
+    "PUBDATE": "2026-12-21 14:02:12",
+    "TITLE_URL_EN": "https://www.canada.ca/en/environment-climate-change/news/2026/12/carbon-capture-utilization-and-storage-ccus-projects-in-ontario-to-be-eligible-for-investment-tax-credits.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/environnement-changement-climatique/nouvelles/2026/12/les-projets-de-captage-dutilisation-et-de-stockage-du-carbone-en-ontario-seront-admissibles-a-des-credits-dimpot-a-linvestissement.html",
+    "hash": "333ead66212dc24de6b621a575e3cae8",
+    "image_count": 0,
+    "quote_count": 3,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:32.451919+00:00",
     "version": 6
   },
   "334ae1d5d9adbf212cb18e788194c1aa|2026-05-01 13:59:08|https://www.canada.ca/en/correctional-service/news/2026/05/death-of-an-inmate-from-beaver-creek-institution.html|https://www.canada.ca/fr/service-correctionnel/nouvelles/2026/05/deces-dun-detenu-de-letablissement-de-beaver-creek.html": {
@@ -35912,6 +35978,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-12-19T03:37:45.646183+00:00",
+    "version": 6
+  },
+  "36dd85760f053ba8b452010f95086cb3|2026-12-21 14:00:50|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/improving-active-transportation-and-rural-transit-in-manitoba.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/ameliorer-le-transport-actif-et-le-transport-en-commun-en-milieu-rural-au-manitoba.html": {
+    "PUBDATE": "2026-12-21 14:00:50",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/improving-active-transportation-and-rural-transit-in-manitoba.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/ameliorer-le-transport-actif-et-le-transport-en-commun-en-milieu-rural-au-manitoba.html",
+    "hash": "36dd85760f053ba8b452010f95086cb3",
+    "image_count": 0,
+    "quote_count": 5,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:31.505908+00:00",
     "version": 6
   },
   "36e01670b154ce5b44fdc49d0078ea74|2026-02-04 17:48:49|https://www.canada.ca/en/innovation-science-economic-development/news/2026/02/technical-briefing-on-new-strategy-to-transform-canadas-auto-industry.html|https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/02/seance-dinformation-technique-sur-la-nouvelle-strategie-de-transformation-de-lindustrie-canadienne-de-lautomobile.html": {
@@ -45647,6 +45724,17 @@
     "quote_count": 1,
     "status": "ok",
     "updated_at": "2026-05-12T14:50:58.684563+00:00",
+    "version": 6
+  },
+  "460b298fc17514c5447d19ff8a64e8fa|2026-12-21 16:49:10|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-invests-in-community-infrastructure.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/le-canada-investit-dans-des-infrastructures-communautaires.html": {
+    "PUBDATE": "2026-12-21 16:49:10",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/canada-invests-in-community-infrastructure.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/le-canada-investit-dans-des-infrastructures-communautaires.html",
+    "hash": "460b298fc17514c5447d19ff8a64e8fa",
+    "image_count": 0,
+    "quote_count": 1,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:33.687907+00:00",
     "version": 6
   },
   "460b5fb3212ab6282e873e6a3d2cdd06|2026-05-07 11:22:00|https://www.canada.ca/en/public-health/news/2026/05/stronger-mental-health-supports-when-emergencies-strike.html|https://www.canada.ca/fr/sante-publique/nouvelles/2026/05/un-meilleur-soutien-en-matiere-de-sante-mentale-dans-les-situations-durgence.html": {
@@ -63172,17 +63260,6 @@
     "updated_at": "2026-05-12T14:44:14.900870+00:00",
     "version": 6
   },
-  "60d66525153df88f619bd932e3884864|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
-    "PUBDATE": "2026-11-14 10:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
-    "hash": "60d66525153df88f619bd932e3884864",
-    "image_count": 0,
-    "quote_count": 2,
-    "status": "ok",
-    "updated_at": "2026-12-21T03:42:26.431698+00:00",
-    "version": 6
-  },
   "60daa8ed0b7204aff386297a96d301ff|2026-11-10 09:00:55|https://www.canada.ca/en/global-affairs/news/2026/11/backgrounder-project-announcements-made-by-secretary-of-state-sarai-during-visit-to-zambia.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/11/document-dinformation--annonces-de-projets-faites-par-le-secretaire-detat-sarai-lors-de-sa-visite-en-zambie.html": {
     "PUBDATE": "2026-11-10 09:00:55",
     "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/11/backgrounder-project-announcements-made-by-secretary-of-state-sarai-during-visit-to-zambia.html",
@@ -63489,6 +63566,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T15:09:56.838296+00:00",
+    "version": 6
+  },
+  "615f869c815956da51e2b887f7a35379|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
+    "PUBDATE": "2026-12-04 15:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
+    "hash": "615f869c815956da51e2b887f7a35379",
+    "image_count": 1,
+    "quote_count": 4,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:26.909522+00:00",
     "version": 6
   },
   "6166b83051f7a905efefc2037fbd66ac|2024-12-13 09:10:00|https://www.canada.ca/en/canadian-heritage/news/2024/12/statement-by-minister-khera-on-the-the-birthday-of-his-highness-prince-karim-aga-khan-iv.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2024/12/declaration-de-la-ministre-khera-a-loccasion-de-lanniversaire-de-son-altesse-le-prince-karim-aga-khan-iv.html": {
@@ -73600,6 +73688,17 @@
     "updated_at": "2026-05-12T13:24:39.071411+00:00",
     "version": 6
   },
+  "71b34c4f4ecdbf82f1608aea510b40c0|2026-12-21 15:55:20|https://www.canada.ca/en/translation-bureau/news/2026/12/statement-on-the-current-situation-at-the-translation-bureau.html|https://www.canada.ca/fr/bureau-traduction/nouvelles/2026/12/declaration-concernant-la-situation-actuelle-au-bureau-de-la-traduction.html": {
+    "PUBDATE": "2026-12-21 15:55:20",
+    "TITLE_URL_EN": "https://www.canada.ca/en/translation-bureau/news/2026/12/statement-on-the-current-situation-at-the-translation-bureau.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/bureau-traduction/nouvelles/2026/12/declaration-concernant-la-situation-actuelle-au-bureau-de-la-traduction.html",
+    "hash": "71b34c4f4ecdbf82f1608aea510b40c0",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:33.659404+00:00",
+    "version": 6
+  },
   "71b51b24ee88849708286923e6db347e|2025-02-12 13:00:19|https://www.canada.ca/en/employment-social-development/news/2025/02/government-of-canada-funds-14-projects-in-the-yukon-through-the-new-horizons-for-seniors-program.html|https://www.canada.ca/fr/emploi-developpement-social/nouvelles/2025/02/le-gouvernement-du-canada-finance-14-projets-au-yukon-dans-le-cadre-du-programme-nouveaux-horizons-pour-les-aines.html": {
     "PUBDATE": "2025-02-12 13:00:19",
     "TITLE_URL_EN": "https://www.canada.ca/en/employment-social-development/news/2025/02/government-of-canada-funds-14-projects-in-the-yukon-through-the-new-horizons-for-seniors-program.html",
@@ -78869,17 +78968,6 @@
     "updated_at": "2026-12-05T05:44:24.156502+00:00",
     "version": 6
   },
-  "7a3d7229de1dc1c9746a74aee7f6381d|2026-12-10 12:00:15|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-halifax.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/annonce-en-matiere-dinfrastructure-a-halifax.html": {
-    "PUBDATE": "2026-12-10 12:00:15",
-    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/infrastructure-announcement-in-halifax.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/annonce-en-matiere-dinfrastructure-a-halifax.html",
-    "hash": "7a3d7229de1dc1c9746a74aee7f6381d",
-    "image_count": 0,
-    "quote_count": 0,
-    "status": "ok",
-    "updated_at": "2026-12-11T13:18:34.002033+00:00",
-    "version": 6
-  },
   "7a40fef21d7f9ed0cd715f11331972cf|2024-12-11 11:55:36|https://www.canada.ca/en/housing-infrastructure-communities/news/2024/12/federal-government-invests-in-18-innovative-research-projects-to-support-housing-and-infrastructure-needs.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2024/12/le-gouvernement-federal-investit-dans-18-projets-de-recherche-novateurs-afin-de-repondre-aux-besoins-en-matiere-de-logement-et-dinfrastructure.html": {
     "PUBDATE": "2024-12-11 11:55:36",
     "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2024/12/federal-government-invests-in-18-innovative-research-projects-to-support-housing-and-infrastructure-needs.html",
@@ -80055,6 +80143,17 @@
     "quote_count": 3,
     "status": "ok",
     "updated_at": "2026-05-12T14:52:08.008774+00:00",
+    "version": 6
+  },
+  "7c2d3479cbf8d818e00e02c69d9b811f|2026-12-21 12:06:32|https://www.canada.ca/en/department-finance/news/2026/12/low-ratio-mortgage-insurance-rule-changes.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/modification-des-regles-qui-sappliquent-a-lassurance-des-prets-hypothecaires-a-faible-ratio.html": {
+    "PUBDATE": "2026-12-21 12:06:32",
+    "TITLE_URL_EN": "https://www.canada.ca/en/department-finance/news/2026/12/low-ratio-mortgage-insurance-rule-changes.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/modification-des-regles-qui-sappliquent-a-lassurance-des-prets-hypothecaires-a-faible-ratio.html",
+    "hash": "7c2d3479cbf8d818e00e02c69d9b811f",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:31.126072+00:00",
     "version": 6
   },
   "7c2fe5f4340809ce294eb5ad442b4172|2026-05-13 19:50:57|https://www.canada.ca/en/global-affairs/news/2026/05/minister-anand-speaks-with-omans-minister-energy-and-minerals.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/05/la-ministre-anand-sentretient-avec-le-ministre-de-lenergie-et-des-ressources-minerales-doman.html": {
@@ -85755,17 +85854,6 @@
     "updated_at": "2026-05-12T14:47:55.423370+00:00",
     "version": 6
   },
-  "851d9068f182800d0b81415602c73bb7|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
-    "PUBDATE": "2026-12-04 15:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
-    "hash": "851d9068f182800d0b81415602c73bb7",
-    "image_count": 1,
-    "quote_count": 4,
-    "status": "ok",
-    "updated_at": "2026-12-21T03:42:28.511671+00:00",
-    "version": 6
-  },
   "8524ec3813709a562d09f2e219f663a8|2026-02-26 14:14:31|https://www.canada.ca/en/department-national-defence/news/2026/02/department-of-national-defence-to-accept-naval-large-tug-canso.html|https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/02/le-ministere-de-la-defense-nationale-accepte-la-livraison-du-gros-remorqueur-naval-canso.html": {
     "PUBDATE": "2026-02-26 14:14:31",
     "TITLE_URL_EN": "https://www.canada.ca/en/department-national-defence/news/2026/02/department-of-national-defence-to-accept-naval-large-tug-canso.html",
@@ -87436,6 +87524,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:41:19.840425+00:00",
+    "version": 6
+  },
+  "87c66cea650d140670da1613d937bbb7|2026-12-21 12:06:14|https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-moves-forward-with-measures-to-give-canadian-homebuyers-more-mortgage-options.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-met-en-uvre-des-mesures-visant-a-offrir-aux-acheteurs-canadiens-plus-doptions-de-prets-hypothecaires.html": {
+    "PUBDATE": "2026-12-21 12:06:14",
+    "TITLE_URL_EN": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-moves-forward-with-measures-to-give-canadian-homebuyers-more-mortgage-options.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-gouvernement-du-canada-met-en-uvre-des-mesures-visant-a-offrir-aux-acheteurs-canadiens-plus-doptions-de-prets-hypothecaires.html",
+    "hash": "87c66cea650d140670da1613d937bbb7",
+    "image_count": 0,
+    "quote_count": 1,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:29.375907+00:00",
     "version": 6
   },
   "87c69969b41b67f398cbe701de26103e|2025-07-08 15:00:40|https://www.canada.ca/en/department-finance/news/2025/07/minister-champagne-to-attend-the-ukraine-recovery-conference-in-rome.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2025/07/le-ministre-champagne-participera-a-la-conference-sur-le-redressement-de-lukraine-a-rome.html": {
@@ -90505,6 +90604,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-08-27T06:49:04.987013+00:00",
+    "version": 6
+  },
+  "8ce9e6db4a3006c8ec4baac31d56625f|2026-12-21 13:57:08|https://www.canada.ca/en/correctional-service/news/2026/12/death-of-an-inmate-from-collins-bay-institution.html|https://www.canada.ca/fr/service-correctionnel/nouvelles/2026/12/deces-dun-detenu-de-letablissement-de-collins-bay.html": {
+    "PUBDATE": "2026-12-21 13:57:08",
+    "TITLE_URL_EN": "https://www.canada.ca/en/correctional-service/news/2026/12/death-of-an-inmate-from-collins-bay-institution.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/service-correctionnel/nouvelles/2026/12/deces-dun-detenu-de-letablissement-de-collins-bay.html",
+    "hash": "8ce9e6db4a3006c8ec4baac31d56625f",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:30.363780+00:00",
     "version": 6
   },
   "8ced3d12ef1d658e584fa904cdb88286|2025-05-14 12:40:23|https://www.canada.ca/en/department-finance/news/2025/05/minister-of-finance-to-co-host-g7-finance-ministers-and-central-bank-governors-meeting-in-banff.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2025/05/le-ministre-des-finances-copresidera-la-reunion-des-ministres-des-finances-et-des-gouverneurs-des-banques-centrales-du-g7-a-banff.html": {
@@ -98405,6 +98515,17 @@
     "updated_at": "2026-05-12T14:09:04.745390+00:00",
     "version": 6
   },
+  "98bce67346e57019969fcad439e1f4b3|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
+    "PUBDATE": "2026-11-14 10:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/minister-miller-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/le-ministre-miller-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
+    "hash": "98bce67346e57019969fcad439e1f4b3",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:23.702871+00:00",
+    "version": 6
+  },
   "98cb9dcade5dc15ac12179a411f5b8b7|2026-04-29 22:34:48|https://www.canada.ca/en/department-finance/news/2026/04/canada-welcomes-progress-towards-the-establishment-of-the-defence-security-and-resilience-bank-and-hosting-its-headquarters.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2026/04/le-canada-se-rejouit-des-progres-realises-vers-letablissement-de-la-banque-de-la-defense-de-la-securite-et-de-la-resilience.html": {
     "PUBDATE": "2026-04-29 22:34:48",
     "TITLE_URL_EN": "https://www.canada.ca/en/department-finance/news/2026/04/canada-welcomes-progress-towards-the-establishment-of-the-defence-security-and-resilience-bank-and-hosting-its-headquarters.html",
@@ -99008,6 +99129,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T13:58:37.268132+00:00",
+    "version": 6
+  },
+  "99a0d4c1d5dd9839f66e9661e17a33fb|2026-12-21 10:00:00|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/now-accepting-project-funding-applications-under-the-zero-emission-transit-fund.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/les-demandes-de-financement-de-projets-sont-maintenant-acceptees-dans-le-cadre-du-fonds-pour-le-transport-en-commun-a-zero-emission.html": {
+    "PUBDATE": "2026-12-21 10:00:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/now-accepting-project-funding-applications-under-the-zero-emission-transit-fund.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/les-demandes-de-financement-de-projets-sont-maintenant-acceptees-dans-le-cadre-du-fonds-pour-le-transport-en-commun-a-zero-emission.html",
+    "hash": "99a0d4c1d5dd9839f66e9661e17a33fb",
+    "image_count": 0,
+    "quote_count": 1,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:27.206720+00:00",
     "version": 6
   },
   "99a23300484f2ee194fe9c6ea6ed0e16|2026-07-13 14:00:13|https://www.canada.ca/en/agriculture-agri-food/news/2026/07/minister-macdonald-concludes-successful-outreach-to-alberta-during-the-calgary-stampede.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/07/le-ministre-macdonald-conclut-avec-succes-sa-visite-en-alberta-pendant-le-stampede-de-calgary.html": {
@@ -101056,17 +101188,6 @@
     "updated_at": "2026-05-12T14:38:23.007783+00:00",
     "version": 6
   },
-  "9c5a4fb04e690a19a164d1c3ae78bca9|2026-11-14 10:30:00|https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html": {
-    "PUBDATE": "2026-11-14 10:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2026/11/parliamentary-secretary-chenette-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/11/la-secretaire-parlementaire-chenette-presente-les-investissements-du-gouvernement-du-canada-dans-le-budgetde-2026--maitres-chez-nous.html",
-    "hash": "9c5a4fb04e690a19a164d1c3ae78bca9",
-    "image_count": 0,
-    "quote_count": 2,
-    "status": "ok",
-    "updated_at": "2026-12-21T03:42:26.425614+00:00",
-    "version": 6
-  },
   "9c5aa90be63a82d89fa378a302b5b865|2026-11-14 12:51:00|https://www.canada.ca/en/agriculture-agri-food/news/2026/11/minister-macdonald-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/11/le-ministre-macdonald-presente-les-investissements-du-gouvernement-du-canada-dans-le-budget-de-2026--maitres-chez-nous.html": {
     "PUBDATE": "2026-11-14 12:51:00",
     "TITLE_URL_EN": "https://www.canada.ca/en/agriculture-agri-food/news/2026/11/minister-macdonald-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html",
@@ -101098,17 +101219,6 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-08-13T01:26:33.267144+00:00",
-    "version": 6
-  },
-  "9c6049bb5316191cc766ab444bb7aa4f|2026-12-17 13:23:40|https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-anicinape-community-of-kitcisakik-and-indigenous-services-canada-celebrate-a-new-milestone-in-community-health-care.html|https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/la-communaute-anicinape-de-kitcisakik-et-services-aux-autochtones-canada-celebrent-une-nouvelle-etape-pour-les-soins-de-sante-communautaires.html": {
-    "PUBDATE": "2026-12-17 13:23:40",
-    "TITLE_URL_EN": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-anicinape-community-of-kitcisakik-and-indigenous-services-canada-celebrate-a-new-milestone-in-community-health-care.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/la-communaute-anicinape-de-kitcisakik-et-services-aux-autochtones-canada-celebrent-une-nouvelle-etape-pour-les-soins-de-sante-communautaires.html",
-    "hash": "9c6049bb5316191cc766ab444bb7aa4f",
-    "image_count": 0,
-    "quote_count": 3,
-    "status": "ok",
-    "updated_at": "2026-12-19T03:37:43.652683+00:00",
     "version": 6
   },
   "9c620f442b1970c3a6d823a842701f7f|2026-06-18 17:00:35|https://www.canada.ca/en/canadian-heritage/news/2026/06/government-of-canada-supports-the-project-the-portrait-of-vitality-a-foundational-model-for-evidence-based-community-development-in-the-field-of-of.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2026/06/le-gouvernement-du-canada-appuie-le-projet--le-portrait-de-la-vitalite--un-modele-fondamental-pour-le-developpement-communautaire-fonde-sur-des-don.html": {
@@ -114861,6 +114971,17 @@
     "updated_at": "2026-05-12T14:32:22.930196+00:00",
     "version": 6
   },
+  "b2770ad3b497095b4e28202dc2eb1807|2026-12-21 17:59:17|https://www.canada.ca/en/defence-investment-agency/news/2026/12/special-operations-forces-medium-lift-capability-foreign-military-sales.html|https://www.canada.ca/fr/agence-investissement-defense/nouvelles/2026/12/capacite-de-transport-moyen-des-forces-doperations-speciales--ventes-militaires-a-letranger.html": {
+    "PUBDATE": "2026-12-21 17:59:17",
+    "TITLE_URL_EN": "https://www.canada.ca/en/defence-investment-agency/news/2026/12/special-operations-forces-medium-lift-capability-foreign-military-sales.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/agence-investissement-defense/nouvelles/2026/12/capacite-de-transport-moyen-des-forces-doperations-speciales--ventes-militaires-a-letranger.html",
+    "hash": "b2770ad3b497095b4e28202dc2eb1807",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:36.291069+00:00",
+    "version": 6
+  },
   "b278f4f641066d203aa2aee35325079f|2025-05-28 10:53:51|https://www.canada.ca/en/employment-social-development/news/2025/05/labour-market-ministers-taking-action-to-improve-labour-mobility-in-canada.html|https://www.canada.ca/fr/emploi-developpement-social/nouvelles/2025/05/les-ministres-du-marche-du-travail-prennent-des-mesures-pour-ameliorer-la-mobilite-de-la-main-duvre-au-canada.html": {
     "PUBDATE": "2025-05-28 10:53:51",
     "TITLE_URL_EN": "https://www.canada.ca/en/employment-social-development/news/2025/05/labour-market-ministers-taking-action-to-improve-labour-mobility-in-canada.html",
@@ -118731,6 +118852,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T15:09:33.016184+00:00",
+    "version": 6
+  },
+  "b8f5eb3f91f4811d5e2b812c2e2beb72|2026-12-17 13:23:40|https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-anicinape-community-of-kitcisakik-and-indigenous-services-canada-celebrate-a-new-milestone-in-community-health-care.html|https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/la-communaute-anicinape-de-kitcisakik-et-services-aux-autochtones-canada-celebrent-une-nouvelle-etape-pour-les-soins-de-sante-communautaires.html": {
+    "PUBDATE": "2026-12-17 13:23:40",
+    "TITLE_URL_EN": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-anicinape-community-of-kitcisakik-and-indigenous-services-canada-celebrate-a-new-milestone-in-community-health-care.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/la-communaute-anicinape-de-kitcisakik-et-services-aux-autochtones-canada-celebrent-une-nouvelle-etape-pour-les-soins-de-sante-communautaires.html",
+    "hash": "b8f5eb3f91f4811d5e2b812c2e2beb72",
+    "image_count": 0,
+    "quote_count": 3,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:23.626254+00:00",
     "version": 6
   },
   "b8fac20a6eb814986afca900e01fb7a9|2025-02-05 17:32:51|https://www.canada.ca/en/public-safety-canada/news/2025/02/minister-david-mcguinty-and-parliamentary-secretary-jennifer-oconnell-to-scrum-following-address-to-business-council-of-canada.html|https://www.canada.ca/fr/securite-publique-canada/nouvelles/2025/02/le-ministre-david-mcguinty-et-la-secretaire-parlementaire-jennifer-oconnell-tiendront-une-melee-de-presse-apres-leurs-discours-au-conseil-canadien-.html": {
@@ -126255,6 +126387,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-11-17T06:09:25.297220+00:00",
+    "version": 6
+  },
+  "c46dc9f098775ae399acb733c3efe165|2026-12-21 11:14:13|https://www.canada.ca/en/department-national-defence/news/2026/12/canadian-armed-forces-highlight-2026-northern-and-arctic-operations.html|https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/les-forces-armees-canadiennes-soulignent-les-operations-dans-le-nord-et-larctique-en-2026.html": {
+    "PUBDATE": "2026-12-21 11:14:13",
+    "TITLE_URL_EN": "https://www.canada.ca/en/department-national-defence/news/2026/12/canadian-armed-forces-highlight-2026-northern-and-arctic-operations.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/les-forces-armees-canadiennes-soulignent-les-operations-dans-le-nord-et-larctique-en-2026.html",
+    "hash": "c46dc9f098775ae399acb733c3efe165",
+    "image_count": 0,
+    "quote_count": 3,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:27.206849+00:00",
     "version": 6
   },
   "c46e359e110741eca257edab931ef8fc|2025-03-07 16:35:37|https://www.canada.ca/en/department-justice/news/2025/03/minister-of-justice-and-attorney-general-of-canada-announces-judicial-appointments-to-the-federal-court.html|https://www.canada.ca/fr/ministere-justice/nouvelles/2025/03/le-ministre-de-la-justice-et-procureur-general-du-canada-annonce-des-nominations-a-la-cour-federale.html": {
@@ -135486,6 +135629,17 @@
     "updated_at": "2026-05-12T14:21:56.206648+00:00",
     "version": 6
   },
+  "d20ca2f4685dab34f103a29c7739207c|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
+    "PUBDATE": "2026-12-04 15:30:00",
+    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/backgrounder-government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/document-dinformation--le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
+    "hash": "d20ca2f4685dab34f103a29c7739207c",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:23.856012+00:00",
+    "version": 6
+  },
   "d20e77afdbad04840e83c5e9b32e8226|2025-02-19 14:34:57|https://www.canada.ca/en/public-safety-canada/news/2025/02/government-of-canada-invests-up-to-48-million-to-raise-awareness-about-laws-designed-to-keep-canadians-safe-from-firearms-violence.html|https://www.canada.ca/fr/securite-publique-canada/nouvelles/2025/02/le-gouvernement-du-canada-investit-jusqua-48-millions-de-dollars-pour-sensibiliser-les-canadiens-aux-lois-concues-pour-les-proteger-contre-la-viole.html": {
     "PUBDATE": "2025-02-19 14:34:57",
     "TITLE_URL_EN": "https://www.canada.ca/en/public-safety-canada/news/2025/02/government-of-canada-invests-up-to-48-million-to-raise-awareness-about-laws-designed-to-keep-canadians-safe-from-firearms-violence.html",
@@ -140084,6 +140238,17 @@
     "updated_at": "2026-05-12T13:39:22.779769+00:00",
     "version": 6
   },
+  "d946393aa08c151153521e77ec4ef3ff|2026-12-21 14:13:56|https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-appoints-isabelle-t-jacques-as-commissioner-of-competition.html|https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-nomme-isabelle-t-jacques-au-poste-de-commissaire-de-la-concurrence.html": {
+    "PUBDATE": "2026-12-21 14:13:56",
+    "TITLE_URL_EN": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-appoints-isabelle-t-jacques-as-commissioner-of-competition.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-gouvernement-du-canada-nomme-isabelle-t-jacques-au-poste-de-commissaire-de-la-concurrence.html",
+    "hash": "d946393aa08c151153521e77ec4ef3ff",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:34.385688+00:00",
+    "version": 6
+  },
   "d954aa523e2a4825c1df0e107f1a7eeb|2026-02-24 11:37:07|https://www.canada.ca/en/innovation-science-economic-development/news/2026/02/parliamentary-secretary-carlos-leitao-to-deliver-remarks-at-a-laval-innov-conference.html|https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/02/le-secretaire-parlementaire-carlos-leitao-prononcera-une-allocution-lors-dun-evenement-organise-par-laval-innov.html": {
     "PUBDATE": "2026-02-24 11:37:07",
     "TITLE_URL_EN": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/02/parliamentary-secretary-carlos-leitao-to-deliver-remarks-at-a-laval-innov-conference.html",
@@ -142425,6 +142590,17 @@
     "quote_count": 2,
     "status": "ok",
     "updated_at": "2026-05-14T02:42:00.210207+00:00",
+    "version": 6
+  },
+  "dd10fb2db90334d1edd431352e248a75|2026-12-21 10:30:10|https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html|https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html": {
+    "PUBDATE": "2026-12-21 10:30:10",
+    "TITLE_URL_EN": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/innovation-sciences-developpement-economique/nouvelles/2026/12/le-canada-amorce-la-prochaine-phase-du-programme-des-champions-quantiques-canadiens-en-vue-de-renforcer-les-capacites-de-calcul-souveraines.html",
+    "hash": "dd10fb2db90334d1edd431352e248a75",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:29.046275+00:00",
     "version": 6
   },
   "dd132a23d2e60156a9aac87e35278940|2026-01-13 12:37:11|https://www.canada.ca/en/agriculture-agri-food/news/2026/01/governments-of-canada-and-saskatchewan-invest-97-million-in-crop-research.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/01/les-gouvernements-du-canada-et-de-la-saskatchewan-investissent-97-millions-de-dollars-dans-la-recherche-sur-les-cultures.html": {
@@ -145153,17 +145329,6 @@
     "quote_count": 3,
     "status": "ok",
     "updated_at": "2026-08-25T00:58:35.637227+00:00",
-    "version": 6
-  },
-  "e1815228e191be79e34a8a7e249d3d11|2026-12-04 15:30:00|https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html|https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html": {
-    "PUBDATE": "2026-12-04 15:30:00",
-    "TITLE_URL_EN": "https://www.canada.ca/en/prairies-economic-development/news/2026/12/government-of-canada-supports-growth-of-saskatchewan-forest-sector.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/developpement-economique-prairies/nouvelles/2026/12/le-gouvernement-du-canada-appuie-la-croissance-du-secteur-forestier-de-la-saskatchewan.html",
-    "hash": "e1815228e191be79e34a8a7e249d3d11",
-    "image_count": 1,
-    "quote_count": 4,
-    "status": "ok",
-    "updated_at": "2026-12-21T03:42:31.774532+00:00",
     "version": 6
   },
   "e18608488a2ff5a64453394bd61075cf|2026-11-20 10:46:47|https://www.canada.ca/en/employment-social-development/news/2026/11/statement-by-the-secretary-of-state-for-children-and-youth-on-national-child-day-2026.html|https://www.canada.ca/fr/emploi-developpement-social/nouvelles/2026/11/declaration-de-la-secretaire-detat-a-lenfance-et-a-la-jeunesse-a-loccasion-de-la-journee-nationale-de-lenfantde-2026.html": {
@@ -148145,6 +148310,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-06-30T02:50:46.023423+00:00",
+    "version": 6
+  },
+  "e60002dae941eee236a774f89d2b0fa2|2026-12-21 11:00:47|https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-orders-new-trial-in-ontario-case-following-conviction-review.html|https://www.canada.ca/fr/ministere-justice/nouvelles/2026/12/le-ministre-de-la-justice-ordonne-la-tenue-dun-nouveau-proces-dans-une-affaire-en-ontario-a-la-suite-de-la-revision-dune-condamnation.html": {
+    "PUBDATE": "2026-12-21 11:00:47",
+    "TITLE_URL_EN": "https://www.canada.ca/en/department-justice/news/2026/12/minister-of-justice-orders-new-trial-in-ontario-case-following-conviction-review.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/ministere-justice/nouvelles/2026/12/le-ministre-de-la-justice-ordonne-la-tenue-dun-nouveau-proces-dans-une-affaire-en-ontario-a-la-suite-de-la-revision-dune-condamnation.html",
+    "hash": "e60002dae941eee236a774f89d2b0fa2",
+    "image_count": 0,
+    "quote_count": 1,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:26.015845+00:00",
     "version": 6
   },
   "e6012dd4e1e8c1ec2c9d0d8bd787f8ef|2026-10-07 14:45:01|https://www.canada.ca/en/agriculture-agri-food/news/2026/10/2027-saskatchewan-agriculture-student-scholarship-now-accepting-applications.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/10/les-demandes-sont-maintenant-acceptees-pour-la-bourse-detudes-en-agriculture-de-la-saskatchewan-de-2027.html": {
@@ -154032,17 +154208,6 @@
     "updated_at": "2026-05-12T14:31:06.406288+00:00",
     "version": 6
   },
-  "f02509ecdf07268d794beec2453557f8|2026-12-15 14:56:09|https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-government-of-canada-government-of-quebec-and-the-city-of-quebec-celebrate-the-official-opening-of-the-yahndawa-community-living-environment.html|https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/les-gouvernements-du-canada-et-du-quebec-et-la-ville-de-quebec-celebrent-linauguration-du-milieu-de-vie-communautaire-yahndawa.html": {
-    "PUBDATE": "2026-12-15 14:56:09",
-    "TITLE_URL_EN": "https://www.canada.ca/en/indigenous-services-canada/news/2026/12/the-government-of-canada-government-of-quebec-and-the-city-of-quebec-celebrate-the-official-opening-of-the-yahndawa-community-living-environment.html",
-    "TITLE_URL_FR": "https://www.canada.ca/fr/services-autochtones-canada/nouvelles/2026/12/les-gouvernements-du-canada-et-du-quebec-et-la-ville-de-quebec-celebrent-linauguration-du-milieu-de-vie-communautaire-yahndawa.html",
-    "hash": "f02509ecdf07268d794beec2453557f8",
-    "image_count": 0,
-    "quote_count": 9,
-    "status": "ok",
-    "updated_at": "2026-12-17T04:21:56.694533+00:00",
-    "version": 6
-  },
   "f027091e187caf06fe2f2ac6585ebfb8|2026-12-16 10:01:26|https://www.canada.ca/en/national-film-board/news/2026/12/national-film-board-of-canada-launches-indigenous-voices-a-new-free-learning-resource-for-canadian-educators.html|https://www.canada.ca/fr/office-national-film/nouvelles/2026/12/loffice-national-du-film-du-canada-lance-voix-autochtones-une-nouvelle-ressource-pedagogique-gratuite-destinee-au-personnel-enseignant-du-canada.html": {
     "PUBDATE": "2026-12-16 10:01:26",
     "TITLE_URL_EN": "https://www.canada.ca/en/national-film-board/news/2026/12/national-film-board-of-canada-launches-indigenous-voices-a-new-free-learning-resource-for-canadian-educators.html",
@@ -154734,6 +154899,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:46:40.105587+00:00",
+    "version": 6
+  },
+  "f12028214722b0c5bbc2667b10e00300|2026-12-21 11:35:56|https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-welcomes-imf-recognition-of-canadas-economic-resilience-and-investment-agenda.html|https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-ministre-champagne-se-rejouit-que-le-fmi-reconnaisse-la-resilience-economique-et-le-programme-dinvestissement-du-canada.html": {
+    "PUBDATE": "2026-12-21 11:35:56",
+    "TITLE_URL_EN": "https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-welcomes-imf-recognition-of-canadas-economic-resilience-and-investment-agenda.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/ministere-finances/nouvelles/2026/12/le-ministre-champagne-se-rejouit-que-le-fmi-reconnaisse-la-resilience-economique-et-le-programme-dinvestissement-du-canada.html",
+    "hash": "f12028214722b0c5bbc2667b10e00300",
+    "image_count": 0,
+    "quote_count": 1,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:30.664097+00:00",
     "version": 6
   },
   "f12125874eb2e9453ecfb7362ac8556c|2024-10-29 11:31:54|https://www.canada.ca/en/correctional-service/news/2024/10/correctional-service-of-canada-responds-to-correctional-investigators-2023-2024-annual-report.html|https://www.canada.ca/fr/service-correctionnel/nouvelles/2024/10/le-service-correctionnel-du-canada-repond-au-rapport-annuel-2023-2024-du-bureau-de-lenqueteur-correctionnel.html": {
@@ -156032,6 +156208,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:08:45.445106+00:00",
+    "version": 6
+  },
+  "f31fa184efda4574f8a5380236fffcb1|2026-12-21 10:07:36|https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-invests-in-hate-crime-training-for-atlantic-region-police-services.html|https://www.canada.ca/fr/securite-publique-canada/nouvelles/2026/12/le-gouvernement-du-canada-investit-dans-la-formation-sur-les-crimes-haineux-a-lintention-des-services-de-police-du-canada-atlantique.html": {
+    "PUBDATE": "2026-12-21 10:07:36",
+    "TITLE_URL_EN": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-invests-in-hate-crime-training-for-atlantic-region-police-services.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/securite-publique-canada/nouvelles/2026/12/le-gouvernement-du-canada-investit-dans-la-formation-sur-les-crimes-haineux-a-lintention-des-services-de-police-du-canada-atlantique.html",
+    "hash": "f31fa184efda4574f8a5380236fffcb1",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:29.160651+00:00",
     "version": 6
   },
   "f321966c6fdff84f80aa3afd8f8ae638|2026-08-17 12:01:24|https://www.canada.ca/en/environment-climate-change/news/2026/08/dr-stewart-elgie-and-genevieve-morin-selected-as-co-chairs-during-the-first-meeting-of-the-expert-taskforce-on-natural-capital-accounting-and-natur.html|https://www.canada.ca/fr/environnement-changement-climatique/nouvelles/2026/08/stewart-elgie-ph-d-et-genevieve-morin-ont-ete-selectionnes-comme-copresidents-lors-de-la-premiere-reunion-du-groupe-dexperts-sur-la-comptabilite-du.html": {
@@ -162876,6 +163063,17 @@
     "updated_at": "2026-05-12T14:25:07.299346+00:00",
     "version": 6
   },
+  "fdd68e0d59c55981801358e44eaaf588|2026-12-21 10:49:20|https://www.canada.ca/en/agriculture-agri-food/news/2026/12/the-government-of-canada-and-the-province-of-ontario-collaborate-to-strengthen-food-security.html|https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/12/le-gouvernement-du-canada-et-la-province-de-lontario-collaborent-pour-renforcer-la-securite-alimentaire.html": {
+    "PUBDATE": "2026-12-21 10:49:20",
+    "TITLE_URL_EN": "https://www.canada.ca/en/agriculture-agri-food/news/2026/12/the-government-of-canada-and-the-province-of-ontario-collaborate-to-strengthen-food-security.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/agriculture-agroalimentaire/nouvelles/2026/12/le-gouvernement-du-canada-et-la-province-de-lontario-collaborent-pour-renforcer-la-securite-alimentaire.html",
+    "hash": "fdd68e0d59c55981801358e44eaaf588",
+    "image_count": 0,
+    "quote_count": 3,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:28.231457+00:00",
+    "version": 6
+  },
   "fde51455a9d5e24990bfd8c51551a6bb|2024-05-29 10:10:14|https://www.canada.ca/en/institutes-health-research/news/2024/05/celebrating-excellence-in-canadian-research-announcing-recipients-of-the-vanier-canada-graduate-scholarships-and-the-banting-postdoctoral-fellowships.html|https://www.canada.ca/fr/instituts-recherche-sante/nouvelles/2024/05/celebration-de-lexcellence-dans-la-recherche-canadienne--annonce-des-laureats-des-bourses-detudes-superieures-du-canada-vanier-et-des-bourses-postd.html": {
     "PUBDATE": "2024-05-29 10:10:14",
     "TITLE_URL_EN": "https://www.canada.ca/en/institutes-health-research/news/2024/05/celebrating-excellence-in-canadian-research-announcing-recipients-of-the-vanier-canada-graduate-scholarships-and-the-banting-postdoctoral-fellowships.html",
@@ -163270,6 +163468,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T14:50:04.352674+00:00",
+    "version": 6
+  },
+  "fe7581301aa8befaa65032ac4c5e3623|2026-12-21 16:49:20|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-canada-invests-in-community-infrastructure.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/document-dinformation--le-canada-investit-dans-des-infrastructures-communautaires.html": {
+    "PUBDATE": "2026-12-21 16:49:20",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-canada-invests-in-community-infrastructure.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/document-dinformation--le-canada-investit-dans-des-infrastructures-communautaires.html",
+    "hash": "fe7581301aa8befaa65032ac4c5e3623",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-22T05:14:32.874401+00:00",
     "version": 6
   },
   "fe78c8d65479ed6f87a75c47654f3a4c|2025-11-12 16:00:00|https://www.canada.ca/en/one-canadian-economy/news/2025/11/minister-leblanc-to-make-announcement-on-major-projects.html|https://www.canada.ca/fr/unite-economie-canadien/nouvelles/2025/11/le-ministre-leblanc-fera-une-annonce-en-matiere-de-grands-projets.html": {
