@@ -31822,6 +31822,17 @@
     "updated_at": "2026-05-12T13:32:14.538555+00:00",
     "version": 6
   },
+  "30864905aeef393196194682a05a6e8a|2026-12-28 17:08:28|https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-the-department-of-national-defence-and-the-canadian-armed-forces.html|https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/declaration-du-ministere-de-la-defense-nationale-et-des-force-armees-canadiennes.html": {
+    "PUBDATE": "2026-12-28 17:08:28",
+    "TITLE_URL_EN": "https://www.canada.ca/en/department-national-defence/news/2026/12/statement-from-the-department-of-national-defence-and-the-canadian-armed-forces.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/ministere-defense-nationale/nouvelles/2026/12/declaration-du-ministere-de-la-defense-nationale-et-des-force-armees-canadiennes.html",
+    "hash": "30864905aeef393196194682a05a6e8a",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-29T05:40:49.410338+00:00",
+    "version": 6
+  },
   "30a162293aea1e0e3851c09127bd4200|2025-03-07 17:34:56|https://www.canada.ca/en/employment-social-development/news/2025/03/government-of-canada-announces-executive-head-of-the-employment-insurance-board-of-appeal.html|https://www.canada.ca/fr/emploi-developpement-social/nouvelles/2025/03/le-gouvernement-du-canada-annonce-la-nomination-de-la-chef-principale-du-conseil-dappel-en-assurance-emploi.html": {
     "PUBDATE": "2025-03-07 17:34:56",
     "TITLE_URL_EN": "https://www.canada.ca/en/employment-social-development/news/2025/03/government-of-canada-announces-executive-head-of-the-employment-insurance-board-of-appeal.html",
@@ -150389,6 +150400,17 @@
     "quote_count": 2,
     "status": "ok",
     "updated_at": "2026-05-12T14:21:16.655113+00:00",
+    "version": 6
+  },
+  "e95993b4f36d99b2eafaa22cb0607cae|2026-12-28 17:48:03|https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/declaration-commune-des-ministres-des-affaires-etrangeres-du-canada-du-bresil-et-du-mexique-sur-la-situation-a-cuba.html": {
+    "PUBDATE": "2026-12-28 17:48:03",
+    "TITLE_URL_EN": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/12/declaration-commune-des-ministres-des-affaires-etrangeres-du-canada-du-bresil-et-du-mexique-sur-la-situation-a-cuba.html",
+    "hash": "e95993b4f36d99b2eafaa22cb0607cae",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-29T05:40:49.371388+00:00",
     "version": 6
   },
   "e95b05d5bf620106b98603fb90bce4f5|2024-09-12 14:30:15|https://www.canada.ca/en/global-affairs/news/2024/09/minister-hussen-announces-multi-year-funding-of-canadian-foodgrains-bank-to-help-feed-people-affected-by-humanitarian-crises.html|https://www.canada.ca/fr/affaires-mondiales/nouvelles/2024/09/le-ministre-hussen-annonce-un-financement-pluriannuel-de-la-banque-canadienne-de-grains-pour-aider-a-nourrir-les-personnes-touchees-par-des-crises-.html": {
