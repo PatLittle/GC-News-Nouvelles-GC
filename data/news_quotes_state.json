@@ -60169,6 +60169,17 @@
     "updated_at": "2026-05-12T14:00:08.291236+00:00",
     "version": 6
   },
+  "5c502bbbbae0d2fcd4006e6c982dfcea|2026-12-29 11:00:47|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/nouvelles-nominations-au-conseil-dadministration-de-maisons-canada.html": {
+    "PUBDATE": "2026-12-29 11:00:47",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/new-appointees-to-build-canada-homes-board-of-directors.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/nouvelles-nominations-au-conseil-dadministration-de-maisons-canada.html",
+    "hash": "5c502bbbbae0d2fcd4006e6c982dfcea",
+    "image_count": 0,
+    "quote_count": 2,
+    "status": "ok",
+    "updated_at": "2026-12-30T04:42:20.164987+00:00",
+    "version": 6
+  },
   "5c5059f5e70ad9fd7bfa9d578046cc03|2025-11-07 09:10:00|https://www.canada.ca/en/canadian-heritage/news/2025/11/government-of-canada-announces-budget-measures-to-protect-our-canadian-culture-values-and-identity.html|https://www.canada.ca/fr/patrimoine-canadien/nouvelles/2025/11/document-dinformation--budget-de-2025--proteger-la-culture-lidentite-et-les-valeurs-canadiennes.html": {
     "PUBDATE": "2025-11-07 09:10:00",
     "TITLE_URL_EN": "https://www.canada.ca/en/canadian-heritage/news/2025/11/government-of-canada-announces-budget-measures-to-protect-our-canadian-culture-values-and-identity.html",
@@ -144229,6 +144240,17 @@
     "quote_count": 0,
     "status": "ok",
     "updated_at": "2026-05-12T15:10:43.718846+00:00",
+    "version": 6
+  },
+  "df48bdb28169fae2bb2c0b1cdf7b8e67|2026-12-29 11:00:04|https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-new-appointees-to-build-canada-homes-board-of-directors.html|https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/document-dinformation--nouvelles-nominations-au-conseil-dadministration-de-maisons-canada.html": {
+    "PUBDATE": "2026-12-29 11:00:04",
+    "TITLE_URL_EN": "https://www.canada.ca/en/housing-infrastructure-communities/news/2026/12/backgrounder-new-appointees-to-build-canada-homes-board-of-directors.html",
+    "TITLE_URL_FR": "https://www.canada.ca/fr/logement-infrastructures-collectivites/nouvelles/2026/12/document-dinformation--nouvelles-nominations-au-conseil-dadministration-de-maisons-canada.html",
+    "hash": "df48bdb28169fae2bb2c0b1cdf7b8e67",
+    "image_count": 0,
+    "quote_count": 0,
+    "status": "ok",
+    "updated_at": "2026-12-30T04:42:24.112003+00:00",
     "version": 6
   },
   "df4eb05a4dcee91a299f46e2a3e312c7|2024-06-21 10:23:39|https://www.canada.ca/en/immigration-refugees-citizenship/news/2024/06/canada-improves-fairness-for-applicants-by-ending-post-graduation-work-permit-flagpoling.html|https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/2024/06/le-canada-ameliore-lequite-pour-les-demandeurs-en-mettant-fin-aux-allers-retours-a-la-frontiere-pour-les-permis-de-travail-postdiplome.html": {
